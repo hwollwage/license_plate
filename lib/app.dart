@@ -1,6 +1,6 @@
 import 'package:flutter/material.dart';
 
-import 'screens/login_page.dart';
+import 'main_shell.dart';
 import 'theme/app_colors.dart';
 
 class PlateScanApp extends StatelessWidget {
@@ -17,7 +17,7 @@ class PlateScanApp extends StatelessWidget {
         colorScheme: const ColorScheme.dark(primary: lime, surface: panel),
         fontFamily: 'Roboto',
       ),
-      home: const LoginPage(),
+      home: const MainShell(),
     );
   }
 }

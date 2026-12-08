@@ -72,8 +72,6 @@ class HomePage extends StatelessWidget {
         ),
         const SizedBox(height: 26),
         _ScanCard(onTap: onScan),
-        const SizedBox(height: 26),
-        const Row(),
       ],
     );
   }
